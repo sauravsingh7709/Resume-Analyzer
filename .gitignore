@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+*.egg-info/
+.DS_Store
+.env
+secrets.toml
